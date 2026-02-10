@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>三年级学习乐园</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <h1>🎒 三年级学习乐园</h1>
+        <p>随机出题，快乐练习：数学 + 语文小知识。</p>
+      </header>
+
+      <section class="card" id="question-card" aria-live="polite">
+        <h2 id="subject-label">准备开始</h2>
+        <p id="question-text">点击“下一题”生成随机题目。</p>
+        <div class="answer-row">
+          <label for="answer-input" class="sr-only">输入答案</label>
+          <input id="answer-input" type="text" placeholder="在这里输入答案" />
+          <button id="submit-btn">提交</button>
+        </div>
+        <p id="result-text"></p>
+      </section>
+
+      <section class="card stats">
+        <h2>学习记录</h2>
+        <p>总题数：<span id="total-count">0</span></p>
+        <p>答对：<span id="correct-count">0</span></p>
+        <p>正确率：<span id="accuracy">0%</span></p>
+      </section>
+
+      <div class="actions">
+        <button id="next-btn">下一题</button>
+        <button id="reset-btn" class="secondary">清空记录</button>
+      </div>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
